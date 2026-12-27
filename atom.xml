@@ -3,11 +3,47 @@
   <id>https://derivative2002.github.io/</id>
   <title type="text">天朗</title>
   <subtitle type="text">个人站点，内容陆续补充。</subtitle>
-  <updated>2026-12-26T00:00:00.000Z</updated>
+  <updated>2026-12-27T00:00:00.000Z</updated>
   <author><name>天朗</name></author>
   <link rel="alternate" href="https://derivative2002.github.io/"/>
   <link rel="self" href="https://derivative2002.github.io/atom.xml"/>
   <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.16.8</generator>
+    <entry>
+      <id>https://derivative2002.github.io/posts/lead-agents/</id>
+      <title type="text">我怎么带一群 Agent 干活</title>
+      <published>2026-12-27T00:00:00.000Z</published>
+      <updated>2026-12-27T00:00:00.000Z</updated>
+      <author><name>天朗</name></author>
+      <link rel="alternate" href="https://derivative2002.github.io/posts/lead-agents/"/>
+      <summary type="text">一句话交下去，带着上下文干，验过再交回来。</summary>
+      <content type="html"><![CDATA[<p><a href="/posts/dispatch-agents/">上一篇</a>写的是一张工单怎么开。这一篇退一步，画一张图：我说一句话，它怎么变成一件做完的事。</p>
+<figure>
+<div>
+<img alt="左边一列是一件活怎么走：我说一句，主对话分给对的线，方向主管自己派自己盯，Agent 干活，验收没过就打回，最后交出去。右边一列是上下文：先提炼，再按每轮自带、用时再搜、派活时带三种方式给，结论写回。" loading="lazy" width="1472" height="2428" src="/_astro/work.CdjLZFE5_ZnsLC9.webp" />
+</div>
+</figure>
+<p>主对话先听懂我要什么，再分给对的那条线。每条线有一个主管，自己派、自己盯。干完先过验收，没过就打回；要对外的，停下来问我。</p>
+<p>右边那一列是上下文。习惯和分工，每一轮都自动带着；资料和旧对话，用到再搜；派活的时候，再带上这个项目的规矩。我<a href="/posts/become-then-understand/">之前写过</a>，带 Agent 这件事其实很纯粹，把它们各自的上下文管好就行。</p>
+<figure>
+<div>
+<img alt="两只小机器人隔着桌子递信。一条线等于一个主管对话加一个项目加一个目录；递话写四样：结论、证据、要做什么、回给谁。下面是题集、评测工具、评测平台、榜单、模型服务、模型接入、设计系统、个人网站之间的连线。" loading="lazy" width="1472" height="1114" src="/_astro/relay.Dwc8rAhs_vOVsY.webp" />
+</div>
+</figure>
+<p>线一多，同一件事就容易好几处各查各的。所以一条线只认一段主管对话；不是自己线上的事就递过去，不顺手做掉。</p>
+<figure>
+<div>
+<img alt="四步连成一排：中心管任务和对话，几台电脑起 Agent，模型网关管选路和额度，模型看活来挑。" loading="lazy" width="1472" height="642" src="/_astro/where.B2ydNMOx_idw88.webp" />
+</div>
+</figure>
+<p>整套跑在我们的 <a href="https://github.com/nwverse/persona" target="_blank">Persona</a> 上。我拿手机说一句，剩下的在几台电脑上跑。</p>
+<figure>
+<div>
+<img alt="四条规矩：活写进工单，交件带证据，写的人不审自己，对外和删除只有我能点头。" loading="lazy" width="1472" height="712" src="/_astro/rules.CZPxvlo7_29KwFf.webp" />
+</div>
+</figure>
+<p>这四条为什么要守，上一篇都讲过了。</p>
+<p>小机器人的原型是黄小B 的布布和一二。</p>]]></content>
+    </entry>
     <entry>
       <id>https://derivative2002.github.io/posts/dispatch-agents/</id>
       <title type="text">给一群 Agent 派活：工单、回执和勘误件</title>
